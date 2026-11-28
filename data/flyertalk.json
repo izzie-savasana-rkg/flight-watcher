@@ -774,6 +774,77 @@
         "decoder": "claude"
       },
       "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2226981-ba-bos-jfk-jer-class-3600-september-october-27-a.html": {
+      "forum": "Premium Fare Deals",
+      "title": "BA:  BOS/JFK-JER  A-class  $3600  September/October '27",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2226981-ba-bos-jfk-jer-class-3600-september-october-27-a.html",
+      "posted_at": "2026-11-28T15:16:33+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "BOS-JER",
+          "JFK-JER"
+        ],
+        "regions": [
+          "North America",
+          "Europe"
+        ],
+        "cabin": "business",
+        "approx_price": "$3600-$3800",
+        "urgency": "days",
+        "summary": "British Airways business-class round-trip fares from Boston or New York to Jersey with routing through London, priced at $3600 via online travel agencies for September/October 2027 travel with instant upgrade potential.",
+        "decoder": "claude"
+      },
+      "starred": true
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2226980-ey-prg-cnx-rt-biz-1560-euro.html": {
+      "forum": "Premium Fare Deals",
+      "title": "EY: PRG - CNX rt in biz for 1560 euro",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2226980-ey-prg-cnx-rt-biz-1560-euro.html",
+      "posted_at": "2026-11-28T14:45:48+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "PRG-CNX"
+        ],
+        "regions": [
+          "Europe",
+          "SEA"
+        ],
+        "cabin": "business",
+        "approx_price": "€1560 RT (OTA)",
+        "urgency": "ongoing",
+        "summary": "Etihad is offering round-trip business class fares Prague to Chiang Mai from €1560 via OTA or €1660 direct, available through end of 2027.",
+        "decoder": "claude"
+      },
+      "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2226948-rj-fco-mxp-pek-1500c-pp.html": {
+      "forum": "Premium Fare Deals",
+      "title": "RJ: FCO (or MXP) to PEK from 1500€ pp",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2226948-rj-fco-mxp-pek-1500c-pp.html",
+      "posted_at": "2026-11-27T23:14:14+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "error_fare",
+        "routes": [
+          "FCO-PEK",
+          "MXP-PEK"
+        ],
+        "regions": [
+          "Europe",
+          "Asia"
+        ],
+        "cabin": null,
+        "approx_price": "1500€",
+        "urgency": "book_now",
+        "summary": "Apparent error fare on Royal Jordanian from Rome or Milan to Beijing starting at €1500 per person, bookable on RJ website with multiple passengers and flexible dates.",
+        "decoder": "claude"
+      },
+      "starred": false
     }
   }
 }
