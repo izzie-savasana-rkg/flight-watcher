@@ -5515,6 +5515,20 @@
       "price": 1454.0,
       "currency": "GBP",
       "observed_at": "2026-11-28T19:57:13+00:00"
+    },
+    {
+      "depart": "2026-12-19",
+      "return": null,
+      "price": 1115.0,
+      "currency": "GBP",
+      "observed_at": "2026-11-29T20:27:18+00:00"
+    },
+    {
+      "depart": "2027-03-09",
+      "return": null,
+      "price": 977.0,
+      "currency": "GBP",
+      "observed_at": "2026-11-29T20:27:21+00:00"
     }
   ]
 }

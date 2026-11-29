@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-11-29T07:17:14+00:00",
+  "started_at": "2026-11-29T20:26:51+00:00",
   "modules": {
     "prices": {
-      "observations": 4,
-      "alerts": 0,
+      "observations": 14,
+      "alerts": 1,
       "errors": 0
     },
     "flyertalk": {
@@ -13,12 +13,12 @@
       "feed_errors": 2
     },
     "feeds": {
-      "new_items": 4,
+      "new_items": 16,
       "alerts": 0,
       "feed_errors": 0
     }
   },
-  "finished_at": "2026-11-29T07:20:11+00:00",
+  "finished_at": "2026-11-29T20:29:41+00:00",
   "google_queries_used": 42,
-  "run_count": 447
+  "run_count": 448
 }
