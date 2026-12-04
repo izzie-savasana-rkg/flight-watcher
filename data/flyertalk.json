@@ -845,6 +845,99 @@
         "decoder": "claude"
       },
       "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227248-ca-last-minute-yvr-icn-via-pek-37xx-sub-u-3000-a.html": {
+      "forum": "Premium Fare Deals",
+      "title": "CA Last minute? YVR-ICN via PEK $37xx (sub U$3000)",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227248-ca-last-minute-yvr-icn-via-pek-37xx-sub-u-3000-a.html",
+      "posted_at": "2026-12-04T04:53:03+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "YVR-ICN"
+        ],
+        "regions": [
+          "North America",
+          "East Asia"
+        ],
+        "cabin": null,
+        "approx_price": "$3616 CAD",
+        "urgency": "days",
+        "summary": "Last-minute round-trip airfare from Vancouver to Seoul via Beijing available for under CAD $3,616 with departure required within the next week.",
+        "decoder": "claude"
+      },
+      "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227177-pr-yvr-cgk-cad-2849-usd-2000-biz.html": {
+      "forum": "Premium Fare Deals",
+      "title": "PR: YVR to CGK from CAD 2849 (~USD 2000) - Biz",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227177-pr-yvr-cgk-cad-2849-usd-2000-biz.html",
+      "posted_at": "2026-12-02T19:57:41+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "YVR-CGK"
+        ],
+        "regions": [
+          "North America",
+          "SEA"
+        ],
+        "cabin": "J",
+        "approx_price": "CAD 2849 (USD 2000)",
+        "urgency": "unknown",
+        "summary": "Business class fare from Vancouver to Jakarta priced at CAD 2849 (~USD 2000), noted as competitive for Southeast Asia travel.",
+        "decoder": "claude"
+      },
+      "starred": true
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227051-ey-mxpojnb-r-t-f-2936c-b787-suites-all-way.html": {
+      "forum": "Premium Fare Deals",
+      "title": "EY: MXP–JNB r/t in F 2936€ (B787 Suites all the way)",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227051-ey-mxpojnb-r-t-f-2936c-b787-suites-all-way.html",
+      "posted_at": "2026-11-30T08:11:37+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "MXP-JNB"
+        ],
+        "regions": [
+          "Europe",
+          "Africa"
+        ],
+        "cabin": "F",
+        "approx_price": "2936 EUR",
+        "urgency": "ongoing",
+        "summary": "Etihad Airways offering round-trip first class fares from Milan Malpensa to Johannesburg for approximately 2936 EUR per person on Boeing 787 Suites aircraft, available for travel December 2026 through March 2027.",
+        "decoder": "claude"
+      },
+      "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227026-af-kl-dl-bos-cai-r-t-2600-peak-season.html": {
+      "forum": "Premium Fare Deals",
+      "title": "AF/KL/DL:  BOS-CAI  r/t $2600 peak season",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227026-af-kl-dl-bos-cai-r-t-2600-peak-season.html",
+      "posted_at": "2026-11-29T20:00:24+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "BOS-CAI",
+          "NYC-CAI"
+        ],
+        "regions": [
+          "North America",
+          "Africa"
+        ],
+        "cabin": null,
+        "approx_price": "$2600",
+        "urgency": "ongoing",
+        "summary": "Round-trip fares from Boston to Cairo available from $2600 through online travel agencies through end of February, with Air France/KLM/Delta options including lie-flat business class aircraft from Paris.",
+        "decoder": "claude"
+      },
+      "starred": false
     }
   }
 }

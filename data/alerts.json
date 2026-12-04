@@ -5,8 +5,6 @@
     "d1674f7b066e5c86a19a": "2026-11-20T20:07:29+00:00",
     "15888ef9c948d00f8640": "2026-11-10T14:49:27+00:00",
     "e06f63b34f6770f40726": "2026-11-05T19:56:28+00:00",
-    "0517ecefefe30a1cb83d": "2026-11-03T14:07:49+00:00",
-    "1759f0f9a833cd05f900": "2026-11-04T14:29:06+00:00",
     "6f421b7aa292adb63e14": "2026-11-05T19:56:40+00:00",
     "9ca6059e06501607eb0d": "2026-11-07T05:56:01+00:00",
     "0b588b532b8490deef2e": "2026-11-09T06:19:23+00:00",
@@ -50,53 +48,13 @@
     "d26097d4017d29857889": "2026-11-27T08:22:45+00:00",
     "da9579c86102f8eb5f45": "2026-11-28T19:59:59+00:00",
     "34019d672bbf1cbf9b37": "2026-11-28T20:00:02+00:00",
-    "e983bc73e38ab2968de3": "2026-11-28T20:00:04+00:00"
+    "e983bc73e38ab2968de3": "2026-11-28T20:00:04+00:00",
+    "29b0e344d704f1913ef4": "2026-12-04T20:47:32+00:00",
+    "5a31aed24e907d523e47": "2026-12-04T20:47:34+00:00",
+    "18c6328e7b1e3cb1574a": "2026-12-04T20:47:37+00:00",
+    "269cb6c557d857106de6": "2026-12-04T20:47:40+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-15T16:56:56+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: Singapore Airlines direct flights from London to Singapore for £544\nhttps://www.fly4free.com/flight-deals/europe/singapore-airlines-flights-from-london-to-singapore-p544/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-sin",
-          "sin-lon"
-        ]
-      }
-    },
-    {
-      "at": "2026-07-16T07:52:27+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: PRICE DROP 💥 Full-service Singapore Airlines direct flights from Frankfurt to New York 🗽 for €414\nhttps://www.fly4free.com/flight-deals/europe/singapore-airlines-flights-from-frankfurt-to-new-york-e414/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "fra-sin"
-        ]
-      }
-    },
-    {
-      "at": "2026-07-16T16:52:15+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £1933 — 36.1% below normal (median £3026)\nDates: 2026-08-05 → 2026-08-12\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMDVqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTA4LTEyagUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 1933.0
-      }
-    },
-    {
-      "at": "2026-07-16T16:54:51+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: Singapore Airlines flights from Amsterdam to Vietnam for €562\nhttps://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-ho-chi-minh/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "ams-sin"
-        ]
-      }
-    },
     {
       "at": "2026-07-16T21:51:40+00:00",
       "kind": "feed",
@@ -2181,6 +2139,46 @@
       "kind": "health",
       "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
       "meta": {}
+    },
+    {
+      "at": "2026-12-04T20:47:32+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · YVR-ICN\nLast-minute round-trip airfare from Vancouver to Seoul via Beijing available for under CAD $3,616 with departure required within the next week.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227248-ca-last-minute-yvr-icn-via-pek-37xx-sub-u-3000-a.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227248-ca-last-minute-yvr-icn-via-pek-37xx-sub-u-3000-a.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-04T20:47:34+00:00",
+      "kind": "flyertalk",
+      "text": "⭐ <b>FlyerTalk · sale</b> · YVR-CGK\nBusiness class fare from Vancouver to Jakarta priced at CAD 2849 (~USD 2000), noted as competitive for Southeast Asia travel.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227177-pr-yvr-cgk-cad-2849-usd-2000-biz.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227177-pr-yvr-cgk-cad-2849-usd-2000-biz.html",
+        "starred": true,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-04T20:47:37+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · MXP-JNB\nEtihad Airways offering round-trip first class fares from Milan Malpensa to Johannesburg for approximately 2936 EUR per person on Boeing 787 Suites aircraft, available for travel December 2026 through March 2027.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227051-ey-mxpojnb-r-t-f-2936c-b787-suites-all-way.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227051-ey-mxpojnb-r-t-f-2936c-b787-suites-all-way.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-04T20:47:40+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · BOS-CAI, NYC-CAI\nRound-trip fares from Boston to Cairo available from $2600 through online travel agencies through end of February, with Air France/KLM/Delta options including lie-flat business class aircraft from Paris.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227026-af-kl-dl-bos-cai-r-t-2600-peak-season.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227026-af-kl-dl-bos-cai-r-t-2600-peak-season.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
     }
   ]
 }
