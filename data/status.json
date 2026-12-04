@@ -1,8 +1,8 @@
 {
-  "started_at": "2026-12-03T07:03:20+00:00",
+  "started_at": "2026-12-04T07:51:01+00:00",
   "modules": {
     "prices": {
-      "observations": 0,
+      "observations": 2,
       "alerts": 0,
       "errors": 0
     },
@@ -13,12 +13,12 @@
       "feed_errors": 2
     },
     "feeds": {
-      "new_items": 15,
+      "new_items": 16,
       "alerts": 0,
       "feed_errors": 0
     }
   },
-  "finished_at": "2026-12-03T07:06:30+00:00",
+  "finished_at": "2026-12-04T07:54:04+00:00",
   "google_queries_used": 42,
-  "run_count": 452
+  "run_count": 453
 }
