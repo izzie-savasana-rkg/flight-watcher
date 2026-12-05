@@ -43,7 +43,7 @@
     "072c0e68c6fd894d84fd": "2026-11-24T22:24:23+00:00",
     "3e562417134580af0d22": "2026-11-25T21:40:36+00:00",
     "957c57ee4bf72ad4ca7e": "2026-11-26T08:11:51+00:00",
-    "be103c03f45075bc54b4": "2026-12-03T07:06:30+00:00",
+    "be103c03f45075bc54b4": "2026-12-05T07:40:11+00:00",
     "e5b1e9e430c5d879097f": "2026-11-26T21:29:26+00:00",
     "d26097d4017d29857889": "2026-11-27T08:22:45+00:00",
     "da9579c86102f8eb5f45": "2026-11-28T19:59:59+00:00",
@@ -55,17 +55,6 @@
     "269cb6c557d857106de6": "2026-12-04T20:47:40+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-16T21:51:40+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: 💥 Vietnam from London for £371 return — cheap full-service flights to Southeast Asia\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p371/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-sgn"
-        ]
-      }
-    },
     {
       "at": "2026-07-17T07:36:45+00:00",
       "kind": "anomaly",
@@ -2179,6 +2168,12 @@
         "starred": false,
         "deal_type": "sale"
       }
+    },
+    {
+      "at": "2026-12-05T07:40:11+00:00",
+      "kind": "health",
+      "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
+      "meta": {}
     }
   ]
 }
