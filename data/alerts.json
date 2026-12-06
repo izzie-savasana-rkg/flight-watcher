@@ -54,19 +54,10 @@
     "69364e6a38584a59bea0": "2026-12-05T20:26:41+00:00",
     "d34d58ac446ef86a66a3": "2026-12-06T07:27:18+00:00",
     "88031c4b99cd1b0cea5c": "2026-12-06T07:27:21+00:00",
-    "f8d480da453ab686a5a5": "2026-12-06T07:27:24+00:00"
+    "f8d480da453ab686a5a5": "2026-12-06T07:27:24+00:00",
+    "26bda01f2ee921452b89": "2026-12-06T20:28:11+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-19T07:57:38+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> oneway £1405 — 30.4% below normal (median £2018)\nDates: 2026-08-05\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMDVqBRIDTE9OcgUSA1NJTkIBAUgDmAEC&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "oneway",
-        "price": 1405.0
-      }
-    },
     {
       "at": "2026-07-19T20:34:53+00:00",
       "kind": "anomaly",
@@ -2182,6 +2173,17 @@
         "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227294-ay-bru-hel-hkg-r-t-j-c1500.html",
         "starred": false,
         "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-06T20:28:11+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: HIGH SEASON ☀️ Full-service 2-in-1 flights from Frankfurt to Singapore & Oman for €531\nhttps://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-singapore-oman-e531/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "fra-sin"
+        ]
       }
     }
   ]
