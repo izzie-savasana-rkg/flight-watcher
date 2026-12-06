@@ -51,39 +51,12 @@
     "5a31aed24e907d523e47": "2026-12-04T20:47:34+00:00",
     "18c6328e7b1e3cb1574a": "2026-12-04T20:47:37+00:00",
     "269cb6c557d857106de6": "2026-12-04T20:47:40+00:00",
-    "69364e6a38584a59bea0": "2026-12-05T20:26:41+00:00"
+    "69364e6a38584a59bea0": "2026-12-05T20:26:41+00:00",
+    "d34d58ac446ef86a66a3": "2026-12-06T07:27:18+00:00",
+    "88031c4b99cd1b0cea5c": "2026-12-06T07:27:21+00:00",
+    "f8d480da453ab686a5a5": "2026-12-06T07:27:24+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-17T07:38:04+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→BKK</b> return £1621 — 30.4% below normal (median £2330)\nDates: 2026-08-03 → 2026-08-17\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMDNqBRIDTE9OcgUSA0JLSxoaEgoyMDI2LTA4LTE3agUSA0JLS3IFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-bkk",
-        "trip": "return",
-        "price": 1621.0
-      }
-    },
-    {
-      "at": "2026-07-17T16:40:25+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> oneway £1405 — 32.5% below normal (median £2080)\nDates: 2026-08-05\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMDVqBRIDTE9OcgUSA1NJTkIBAUgDmAEC&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "oneway",
-        "price": 1405.0
-      }
-    },
-    {
-      "at": "2026-07-17T21:13:57+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→BKK</b> return £1472 — 36.8% below normal (median £2330)\nDates: 2026-08-05 → 2026-08-12\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMDVqBRIDTE9OcgUSA0JLSxoaEgoyMDI2LTA4LTEyagUSA0JLS3IFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-bkk",
-        "trip": "return",
-        "price": 1472.0
-      }
-    },
     {
       "at": "2026-07-19T07:57:38+00:00",
       "kind": "anomaly",
@@ -2179,6 +2152,36 @@
           "cgk-lon",
           "lon-sgn"
         ]
+      }
+    },
+    {
+      "at": "2026-12-06T07:27:18+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · MTY-MAD\nAmerican Airlines and British Airways are offering business-class one-way fares from Mexico City to Madrid starting at $928 for select January dates.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227310-aa-ba-mty-mad-j-one-way-928-a.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227310-aa-ba-mty-mad-j-one-way-928-a.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-06T07:27:21+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · BLR-DOH, DOH-ORD\nQatar Airways business class fare from Bangalore or Chennai to Chicago via Doha for approximately $1550, available for September/October 2027 travel.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227307-qr-blr-maa-doh-ord-j-1550-a.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227307-qr-blr-maa-doh-ord-j-1550-a.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-06T07:27:24+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · BRU-HEL, HEL-HKG\nFinnair Business roundtrip from Brussels via Helsinki to Hong Kong available May-June 2027 from €1500 for Business Light fares.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227294-ay-bru-hel-hkg-r-t-j-c1500.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227294-ay-bru-hel-hkg-r-t-j-c1500.html",
+        "starred": false,
+        "deal_type": "sale"
       }
     }
   ]

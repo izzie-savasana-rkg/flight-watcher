@@ -938,6 +938,78 @@
         "decoder": "claude"
       },
       "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227310-aa-ba-mty-mad-j-one-way-928-a.html": {
+      "forum": "Premium Fare Deals",
+      "title": "AA/BA: MTY - MAD in J One Way from $928",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227310-aa-ba-mty-mad-j-one-way-928-a.html",
+      "posted_at": "2026-12-05T18:44:51+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "MTY-MAD"
+        ],
+        "regions": [
+          "Americas",
+          "Europe"
+        ],
+        "cabin": "J",
+        "approx_price": "$928",
+        "urgency": "days",
+        "summary": "American Airlines and British Airways are offering business-class one-way fares from Mexico City to Madrid starting at $928 for select January dates.",
+        "decoder": "claude"
+      },
+      "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227307-qr-blr-maa-doh-ord-j-1550-a.html": {
+      "forum": "Premium Fare Deals",
+      "title": "QR: BLR/MAA - DOH - ORD in J ~$1550",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227307-qr-blr-maa-doh-ord-j-1550-a.html",
+      "posted_at": "2026-12-05T15:30:27+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "BLR-DOH",
+          "DOH-ORD"
+        ],
+        "regions": [
+          "South Asia",
+          "Middle East",
+          "North America"
+        ],
+        "cabin": "J",
+        "approx_price": "$1550",
+        "urgency": "days",
+        "summary": "Qatar Airways business class fare from Bangalore or Chennai to Chicago via Doha for approximately $1550, available for September/October 2027 travel.",
+        "decoder": "claude"
+      },
+      "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227294-ay-bru-hel-hkg-r-t-j-c1500.html": {
+      "forum": "Premium Fare Deals",
+      "title": "AY: BRU-HEL-HKG r/t in J - €1500",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227294-ay-bru-hel-hkg-r-t-j-c1500.html",
+      "posted_at": "2026-12-05T08:14:05+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "BRU-HEL",
+          "HEL-HKG"
+        ],
+        "regions": [
+          "Europe",
+          "Asia"
+        ],
+        "cabin": "J",
+        "approx_price": "€1500",
+        "urgency": "days",
+        "summary": "Finnair Business roundtrip from Brussels via Helsinki to Hong Kong available May-June 2027 from €1500 for Business Light fares.",
+        "decoder": "claude"
+      },
+      "starred": false
     }
   }
 }
