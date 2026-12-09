@@ -1,10 +1,8 @@
 {
   "sent": {
     "b9e61a0c3a8e4ae925e2": "2026-11-25T21:38:13+00:00",
-    "41a20aa9f41f638f40dd": "2026-11-08T21:59:34+00:00",
     "d1674f7b066e5c86a19a": "2026-11-20T20:07:29+00:00",
     "15888ef9c948d00f8640": "2026-11-10T14:49:27+00:00",
-    "9ca6059e06501607eb0d": "2026-11-07T05:56:01+00:00",
     "0b588b532b8490deef2e": "2026-11-09T06:19:23+00:00",
     "ebd63aa58a90644f0fdc": "2026-11-09T16:25:59+00:00",
     "95f157972850acaf74d7": "2026-11-09T16:26:37+00:00",
@@ -55,19 +53,10 @@
     "d34d58ac446ef86a66a3": "2026-12-06T07:27:18+00:00",
     "88031c4b99cd1b0cea5c": "2026-12-06T07:27:21+00:00",
     "f8d480da453ab686a5a5": "2026-12-06T07:27:24+00:00",
-    "26bda01f2ee921452b89": "2026-12-06T20:28:11+00:00"
+    "26bda01f2ee921452b89": "2026-12-06T20:28:11+00:00",
+    "f2c0c3013ec9930bcda2": "2026-12-09T03:44:32+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-19T20:34:53+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £2109 — 30.3% below normal (median £3026)\nDates: 2026-10-30 → 2026-11-20\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTAtMzBqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTExLTIwagUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 2109.0
-      }
-    },
     {
       "at": "2026-07-19T20:37:27+00:00",
       "kind": "feed",
@@ -2183,6 +2172,18 @@
         "feed": "Fly4Free",
         "watches": [
           "fra-sin"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:44:32+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: 🔥Macau + Bangkok + one of Thailand’s most beautiful quiet islands from London for only £509 with flights and transfers\nhttps://www.fly4free.com/flight-deals/europe/macau-bangkok-island-p509/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "lon-bkk",
+          "bkk-lon"
         ]
       }
     }
