@@ -2,13 +2,6 @@
   "sent": {
     "b9e61a0c3a8e4ae925e2": "2026-11-25T21:38:13+00:00",
     "d1674f7b066e5c86a19a": "2026-11-20T20:07:29+00:00",
-    "15888ef9c948d00f8640": "2026-11-10T14:49:27+00:00",
-    "0b588b532b8490deef2e": "2026-11-09T06:19:23+00:00",
-    "ebd63aa58a90644f0fdc": "2026-11-09T16:25:59+00:00",
-    "95f157972850acaf74d7": "2026-11-09T16:26:37+00:00",
-    "8459016eee465593f7eb": "2026-11-10T01:32:07+00:00",
-    "2f4b8ec883f8210df8ee": "2026-11-10T14:50:14+00:00",
-    "77e05c3f0c74cea6380b": "2026-11-10T14:50:47+00:00",
     "68251ffd80aa2ed89756": "2026-11-11T14:14:57+00:00",
     "f798543441210b2bf688": "2026-11-29T20:27:21+00:00",
     "41bc62bdf489022d2971": "2026-11-12T00:40:08+00:00",
@@ -54,21 +47,10 @@
     "88031c4b99cd1b0cea5c": "2026-12-06T07:27:21+00:00",
     "f8d480da453ab686a5a5": "2026-12-06T07:27:24+00:00",
     "26bda01f2ee921452b89": "2026-12-06T20:28:11+00:00",
-    "f2c0c3013ec9930bcda2": "2026-12-09T03:44:32+00:00"
+    "f2c0c3013ec9930bcda2": "2026-12-09T03:44:32+00:00",
+    "bdddfd279aaedd9a3390": "2026-12-11T09:15:07+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-19T20:37:27+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: Cheap full-service flights from London to Singapore from £393\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-singapore-p393/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-sin",
-          "sin-lon"
-        ]
-      }
-    },
     {
       "at": "2026-07-20T17:13:43+00:00",
       "kind": "feed",
@@ -2184,6 +2166,17 @@
         "watches": [
           "lon-bkk",
           "bkk-lon"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-11T09:15:07+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: HIGH SEASON 🌊 🌴 Cheap full-service flights from London to Philippines for £380\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-the-philippines-p380/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "lon-mnl"
         ]
       }
     }
