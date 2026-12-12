@@ -2,9 +2,7 @@
   "sent": {
     "b9e61a0c3a8e4ae925e2": "2026-11-25T21:38:13+00:00",
     "d1674f7b066e5c86a19a": "2026-11-20T20:07:29+00:00",
-    "68251ffd80aa2ed89756": "2026-11-11T14:14:57+00:00",
     "f798543441210b2bf688": "2026-11-29T20:27:21+00:00",
-    "41bc62bdf489022d2971": "2026-11-12T00:40:08+00:00",
     "a8c9aa869855a5d8cb21": "2026-11-15T06:24:00+00:00",
     "4b0c7522278ed6066fc3": "2026-11-13T06:37:55+00:00",
     "7492be542d7304e3d023": "2026-11-13T06:37:57+00:00",
@@ -48,55 +46,13 @@
     "f8d480da453ab686a5a5": "2026-12-06T07:27:24+00:00",
     "26bda01f2ee921452b89": "2026-12-06T20:28:11+00:00",
     "f2c0c3013ec9930bcda2": "2026-12-09T03:44:32+00:00",
-    "bdddfd279aaedd9a3390": "2026-12-11T09:15:07+00:00"
+    "bdddfd279aaedd9a3390": "2026-12-11T09:15:07+00:00",
+    "96628beb394d9fe58868": "2026-12-12T05:53:02+00:00",
+    "1e88e4a92c064b755bfc": "2026-12-12T05:53:05+00:00",
+    "e73e42828878924b30c3": "2026-12-12T05:53:07+00:00",
+    "047cec882fa90312ae93": "2026-12-12T05:53:09+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-20T17:13:43+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: 🌴 Epic trip from London: Spain, Mauritius, Singapore, and Bali for just £653\nhttps://www.fly4free.com/flight-deals/europe/london-to-mauritius-indonesia-singapore/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-sin",
-          "sin-lon",
-          "lon-dps"
-        ]
-      }
-    },
-    {
-      "at": "2026-07-20T21:54:42+00:00",
-      "kind": "anomaly",
-      "text": "<b>AMS→KUL</b> return £1812 — 35.1% below normal (median £2792)\nDates: 2026-08-04 → 2026-08-11\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMDRqBRIDQU1TcgUSA0tVTBoaEgoyMDI2LTA4LTExagUSA0tVTHIFEgNBTVNCAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "ams-kul",
-        "trip": "return",
-        "price": 1812.0
-      }
-    },
-    {
-      "at": "2026-07-22T09:40:00+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: HIGH SEASON ☀️ 🌴 Cheap full-service flights from London to the Philippines  for £367\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-the-philippines-p367/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-mnl"
-        ]
-      }
-    },
-    {
-      "at": "2026-07-22T17:04:38+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: Cheap flights from London to Sydney, Australia for £570\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-sydney-p570/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-kul",
-          "kul-lon"
-        ]
-      }
-    },
     {
       "at": "2026-07-23T17:05:55+00:00",
       "kind": "anomaly",
@@ -2178,6 +2134,46 @@
         "watches": [
           "lon-mnl"
         ]
+      }
+    },
+    {
+      "at": "2026-12-12T05:53:02+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · GRU-YYZ\nAeromexico one-way business class fare from São Paulo to Toronto available at $1179 USD on select dates, bookable via Amex travel portal.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227543-am-gru-yyz-j-o-w-1179-usd.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227543-am-gru-yyz-j-o-w-1179-usd.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-12T05:53:05+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · HNL-NRT, HNL-HND, HNL-SFO-NRT, HNL-SFO-HND\nUnited Airlines Polaris (business) one-way from Honolulu to Tokyo at $1571, with options to connect via San Francisco or Guam and select ANA segments.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227508-ua-p-hnl-tyo-1571-o-w.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227508-ua-p-hnl-tyo-1571-o-w.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-12T05:53:07+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · BCN-DOH\nAir Algérie business class round-trip Barcelona to Doha over Christmas/New Year holidays from €1,298 on Trip.com via Spanish language pricing.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227371-bcnodoh-o-air-alg-rie-j-o-c1-298-rt-over-xmas-nye.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227371-bcnodoh-o-air-alg-rie-j-o-c1-298-rt-over-xmas-nye.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-12T05:53:09+00:00",
+      "kind": "flyertalk",
+      "text": "⭐ <b>FlyerTalk · sale</b> · MXP-SIN, MXP-PVG\nGulf Air and Middle East airlines round-trip fares from Milan to Singapore and Shanghai under €1700, with Egypt Air offering one-way pricing at half-price.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227341-gf-ms-mxp-sin-pvg-sub-1700e-rt.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227341-gf-ms-mxp-sin-pvg-sub-1700e-rt.html",
+        "starred": true,
+        "deal_type": "sale"
       }
     }
   ]

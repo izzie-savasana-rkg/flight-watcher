@@ -1010,6 +1010,103 @@
         "decoder": "claude"
       },
       "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227543-am-gru-yyz-j-o-w-1179-usd.html": {
+      "forum": "Premium Fare Deals",
+      "title": "AM: GRU-YYZ in J O/W $1179 USD",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227543-am-gru-yyz-j-o-w-1179-usd.html",
+      "posted_at": "2026-12-10T19:48:52+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "GRU-YYZ"
+        ],
+        "regions": [
+          "South America",
+          "North America"
+        ],
+        "cabin": "J",
+        "approx_price": "$1179 USD",
+        "urgency": "days",
+        "summary": "Aeromexico one-way business class fare from São Paulo to Toronto available at $1179 USD on select dates, bookable via Amex travel portal.",
+        "decoder": "claude"
+      },
+      "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227508-ua-p-hnl-tyo-1571-o-w.html": {
+      "forum": "Premium Fare Deals",
+      "title": "Ua p hnl-tyo 1571 o/w",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227508-ua-p-hnl-tyo-1571-o-w.html",
+      "posted_at": "2026-12-10T03:46:12+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "HNL-NRT",
+          "HNL-HND",
+          "HNL-SFO-NRT",
+          "HNL-SFO-HND"
+        ],
+        "regions": [
+          "US",
+          "Asia"
+        ],
+        "cabin": "J",
+        "approx_price": "$1571",
+        "urgency": "unknown",
+        "summary": "United Airlines Polaris (business) one-way from Honolulu to Tokyo at $1571, with options to connect via San Francisco or Guam and select ANA segments.",
+        "decoder": "claude"
+      },
+      "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227371-bcnodoh-o-air-alg-rie-j-o-c1-298-rt-over-xmas-nye.html": {
+      "forum": "Premium Fare Deals",
+      "title": "BCN–DOH – Air Algérie J – €1,298 RT over Xmas/NYE",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227371-bcnodoh-o-air-alg-rie-j-o-c1-298-rt-over-xmas-nye.html",
+      "posted_at": "2026-12-07T12:08:50+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "BCN-DOH"
+        ],
+        "regions": [
+          "Europe",
+          "Middle East"
+        ],
+        "cabin": "business",
+        "approx_price": "€1,298",
+        "urgency": "days",
+        "summary": "Air Algérie business class round-trip Barcelona to Doha over Christmas/New Year holidays from €1,298 on Trip.com via Spanish language pricing.",
+        "decoder": "claude"
+      },
+      "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227341-gf-ms-mxp-sin-pvg-sub-1700e-rt.html": {
+      "forum": "Premium Fare Deals",
+      "title": "GF, MS from MXP to SIN,PVG sub 1700e rt",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227341-gf-ms-mxp-sin-pvg-sub-1700e-rt.html",
+      "posted_at": "2026-12-06T16:28:21+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "MXP-SIN",
+          "MXP-PVG"
+        ],
+        "regions": [
+          "Europe",
+          "SEA",
+          "Africa"
+        ],
+        "cabin": "unknown",
+        "approx_price": "€1649",
+        "urgency": "days",
+        "summary": "Gulf Air and Middle East airlines round-trip fares from Milan to Singapore and Shanghai under €1700, with Egypt Air offering one-way pricing at half-price.",
+        "decoder": "claude"
+      },
+      "starred": true
     }
   }
 }
