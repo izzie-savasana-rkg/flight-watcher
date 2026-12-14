@@ -1,24 +1,24 @@
 {
-  "started_at": "2026-12-13T13:17:59+00:00",
+  "started_at": "2026-12-14T07:46:52+00:00",
   "modules": {
     "prices": {
-      "observations": 36,
+      "observations": 4,
       "alerts": 0,
-      "errors": 0
+      "errors": 1
     },
     "flyertalk": {
       "new_threads": 0,
       "decoded": 0,
       "alerts": 0,
-      "feed_errors": 2
+      "feed_errors": 0
     },
     "feeds": {
-      "new_items": 6,
-      "alerts": 0,
+      "new_items": 10,
+      "alerts": 1,
       "feed_errors": 0
     }
   },
-  "finished_at": "2026-12-13T13:21:47+00:00",
+  "finished_at": "2026-12-14T07:50:56+00:00",
   "google_queries_used": 42,
-  "run_count": 468
+  "run_count": 469
 }
