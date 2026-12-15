@@ -3,8 +3,6 @@
     "b9e61a0c3a8e4ae925e2": "2026-11-25T21:38:13+00:00",
     "d1674f7b066e5c86a19a": "2026-11-20T20:07:29+00:00",
     "f798543441210b2bf688": "2026-11-29T20:27:21+00:00",
-    "a8c9aa869855a5d8cb21": "2026-11-15T06:24:00+00:00",
-    "390507308a1a33039988": "2026-11-14T22:21:32+00:00",
     "98195be9eea909badf5e": "2026-11-16T22:00:50+00:00",
     "506e3490303fcd73acec": "2026-11-21T19:12:19+00:00",
     "f22c75bdf159a69b2cde": "2026-11-21T19:12:21+00:00",
@@ -36,19 +34,10 @@
     "1e88e4a92c064b755bfc": "2026-12-12T05:53:05+00:00",
     "e73e42828878924b30c3": "2026-12-12T05:53:07+00:00",
     "047cec882fa90312ae93": "2026-12-12T05:53:09+00:00",
-    "7e46757e055426fa4ad3": "2026-12-14T07:50:56+00:00"
+    "7e46757e055426fa4ad3": "2026-12-14T07:50:56+00:00",
+    "d492239ff914249353fc": "2026-12-15T10:03:49+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-25T07:36:22+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £2080 — 31.3% below normal (median £3026)\nDates: 2026-10-30 → 2026-11-20\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTAtMzBqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTExLTIwagUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 2080.0
-      }
-    },
     {
       "at": "2026-07-25T07:37:15+00:00",
       "kind": "anomaly",
@@ -2156,6 +2145,19 @@
       "at": "2026-12-14T07:50:56+00:00",
       "kind": "feed",
       "text": "[public] <b>Fly4Free</b>: Full-service flights from London to Bali, Indonesia 🌴 🥥 for £503\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p503/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "lon-cgk",
+          "cgk-lon",
+          "lon-dps"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-15T10:03:49+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: PRICE DROP 💥 Cheap full-service flights from London to Bali, Indonesia 🌸 for £459\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p459-2/",
       "meta": {
         "feed": "Fly4Free",
         "watches": [
