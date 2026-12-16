@@ -13,7 +13,7 @@
     "072c0e68c6fd894d84fd": "2026-11-24T22:24:23+00:00",
     "3e562417134580af0d22": "2026-11-25T21:40:36+00:00",
     "957c57ee4bf72ad4ca7e": "2026-11-26T08:11:51+00:00",
-    "be103c03f45075bc54b4": "2026-12-05T07:40:11+00:00",
+    "be103c03f45075bc54b4": "2026-12-16T17:20:18+00:00",
     "e5b1e9e430c5d879097f": "2026-11-26T21:29:26+00:00",
     "d26097d4017d29857889": "2026-11-27T08:22:45+00:00",
     "da9579c86102f8eb5f45": "2026-11-28T19:59:59+00:00",
@@ -35,29 +35,10 @@
     "e73e42828878924b30c3": "2026-12-12T05:53:07+00:00",
     "047cec882fa90312ae93": "2026-12-12T05:53:09+00:00",
     "7e46757e055426fa4ad3": "2026-12-14T07:50:56+00:00",
-    "d492239ff914249353fc": "2026-12-15T10:03:49+00:00"
+    "d492239ff914249353fc": "2026-12-15T10:03:49+00:00",
+    "a3ece19a7bd27cb44833": "2026-12-16T17:20:18+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-25T07:37:15+00:00",
-      "kind": "anomaly",
-      "text": "<b>AMS→KUL</b> return £1832 — 33.3% below normal (median £2747)\nDates: 2026-08-08 → 2026-08-22\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMDhqBRIDQU1TcgUSA0tVTBoaEgoyMDI2LTA4LTIyagUSA0tVTHIFEgNBTVNCAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "ams-kul",
-        "trip": "return",
-        "price": 1832.0
-      }
-    },
-    {
-      "at": "2026-07-26T09:03:06+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £2080 — 31.3% below normal (median £3026)\nDates: 2026-11-01 → 2026-11-22\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMDFqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTExLTIyagUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 2080.0
-      }
-    },
     {
       "at": "2026-07-26T15:51:13+00:00",
       "kind": "feed",
@@ -2166,6 +2147,23 @@
           "lon-dps"
         ]
       }
+    },
+    {
+      "at": "2026-12-16T17:20:18+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: HIGH SEASON ☀️ Full-service Lufthansa direct flights from Frankfurt to Malaysia for €624\nhttps://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-malaysia-e624/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "fra-kul"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-16T17:20:18+00:00",
+      "kind": "health",
+      "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
+      "meta": {}
     }
   ]
 }
