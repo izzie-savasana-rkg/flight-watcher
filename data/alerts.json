@@ -12,7 +12,7 @@
     "072c0e68c6fd894d84fd": "2026-11-24T22:24:23+00:00",
     "3e562417134580af0d22": "2026-11-25T21:40:36+00:00",
     "957c57ee4bf72ad4ca7e": "2026-11-26T08:11:51+00:00",
-    "be103c03f45075bc54b4": "2026-12-19T12:10:56+00:00",
+    "be103c03f45075bc54b4": "2026-12-20T12:18:14+00:00",
     "e5b1e9e430c5d879097f": "2026-11-26T21:29:26+00:00",
     "d26097d4017d29857889": "2026-11-27T08:22:45+00:00",
     "da9579c86102f8eb5f45": "2026-11-28T19:59:59+00:00",
@@ -38,17 +38,6 @@
     "a3ece19a7bd27cb44833": "2026-12-16T17:20:18+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-28T10:16:01+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: HIGH SEASON ☀️ Full-service flights from Germany to Singapore from €568\nhttps://www.fly4free.com/flight-deals/europe/flights-from-germany-to-singapore-e568/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "fra-sin"
-        ]
-      }
-    },
     {
       "at": "2026-07-28T17:17:31+00:00",
       "kind": "feed",
@@ -2151,6 +2140,12 @@
     },
     {
       "at": "2026-12-19T12:10:56+00:00",
+      "kind": "health",
+      "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
+      "meta": {}
+    },
+    {
+      "at": "2026-12-20T12:18:14+00:00",
       "kind": "health",
       "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
       "meta": {}
