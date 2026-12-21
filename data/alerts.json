@@ -1,7 +1,6 @@
 {
   "sent": {
     "b9e61a0c3a8e4ae925e2": "2026-11-25T21:38:13+00:00",
-    "d1674f7b066e5c86a19a": "2026-11-20T20:07:29+00:00",
     "f798543441210b2bf688": "2026-11-29T20:27:21+00:00",
     "506e3490303fcd73acec": "2026-11-21T19:12:19+00:00",
     "f22c75bdf159a69b2cde": "2026-11-21T19:12:21+00:00",
@@ -12,7 +11,7 @@
     "072c0e68c6fd894d84fd": "2026-11-24T22:24:23+00:00",
     "3e562417134580af0d22": "2026-11-25T21:40:36+00:00",
     "957c57ee4bf72ad4ca7e": "2026-11-26T08:11:51+00:00",
-    "be103c03f45075bc54b4": "2026-12-20T12:18:14+00:00",
+    "be103c03f45075bc54b4": "2026-12-21T15:15:19+00:00",
     "e5b1e9e430c5d879097f": "2026-11-26T21:29:26+00:00",
     "d26097d4017d29857889": "2026-11-27T08:22:45+00:00",
     "da9579c86102f8eb5f45": "2026-11-28T19:59:59+00:00",
@@ -35,31 +34,10 @@
     "047cec882fa90312ae93": "2026-12-12T05:53:09+00:00",
     "7e46757e055426fa4ad3": "2026-12-14T07:50:56+00:00",
     "d492239ff914249353fc": "2026-12-15T10:03:49+00:00",
-    "a3ece19a7bd27cb44833": "2026-12-16T17:20:18+00:00"
+    "a3ece19a7bd27cb44833": "2026-12-16T17:20:18+00:00",
+    "345aef682b76a2fb5859": "2026-12-21T15:15:18+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-28T17:17:31+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: 🔥🇸🇬 Cheap full-service flights from London to Singapore from £371\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-singapore-p371/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-sin",
-          "sin-lon"
-        ]
-      }
-    },
-    {
-      "at": "2026-07-29T10:16:45+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £2031 — 32.6% below normal (median £3016)\nDates: 2026-08-12 → 2026-08-19\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMTJqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTA4LTE5agUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 2031.0
-      }
-    },
     {
       "at": "2026-07-29T16:57:39+00:00",
       "kind": "feed",
@@ -2146,6 +2124,24 @@
     },
     {
       "at": "2026-12-20T12:18:14+00:00",
+      "kind": "health",
+      "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
+      "meta": {}
+    },
+    {
+      "at": "2026-12-21T15:15:18+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: Thailand’s High Season 🌴🥥 Cheap full-service flights from London to major Thai cities from £394\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-thailand-p394/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "lon-bkk",
+          "bkk-lon"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-21T15:15:19+00:00",
       "kind": "health",
       "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
       "meta": {}
