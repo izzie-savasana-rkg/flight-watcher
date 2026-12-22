@@ -2,9 +2,6 @@
   "sent": {
     "b9e61a0c3a8e4ae925e2": "2026-11-25T21:38:13+00:00",
     "f798543441210b2bf688": "2026-11-29T20:27:21+00:00",
-    "506e3490303fcd73acec": "2026-11-21T19:12:19+00:00",
-    "f22c75bdf159a69b2cde": "2026-11-21T19:12:21+00:00",
-    "2e356ec26abf73db30e3": "2026-11-22T06:42:27+00:00",
     "bf1de5a29d55bf6ff774": "2026-11-22T19:32:09+00:00",
     "8027f82eb79c93969493": "2026-11-23T23:51:53+00:00",
     "9f6296dee5d7cded2ebe": "2026-11-23T23:51:54+00:00",
@@ -35,30 +32,11 @@
     "7e46757e055426fa4ad3": "2026-12-14T07:50:56+00:00",
     "d492239ff914249353fc": "2026-12-15T10:03:49+00:00",
     "a3ece19a7bd27cb44833": "2026-12-16T17:20:18+00:00",
-    "345aef682b76a2fb5859": "2026-12-21T15:15:18+00:00"
+    "345aef682b76a2fb5859": "2026-12-21T15:15:18+00:00",
+    "66cfa510f295dee093e3": "2026-12-22T14:08:04+00:00",
+    "d09dac8e0416946b8777": "2026-12-22T14:08:05+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-29T16:57:39+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: 🇲🇴🇮🇩 2-in-1 trip from London to Macau and Bali for £621 with full-service flights\nhttps://www.fly4free.com/flight-deals/europe/trip-from-london-macau-bali/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-dps"
-        ]
-      }
-    },
-    {
-      "at": "2026-07-30T09:42:14+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £1861 — 37.8% below normal (median £2992)\nDates: 2026-11-04 → 2026-11-11\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMDRqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTExLTExagUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 1861.0
-      }
-    },
     {
       "at": "2026-07-30T21:54:14+00:00",
       "kind": "anomaly",
@@ -2145,6 +2123,29 @@
       "kind": "health",
       "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
       "meta": {}
+    },
+    {
+      "at": "2026-12-22T14:08:04+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: Amazing business class deal!💥 Gulf Air flights from London to Bangkok, Thailand for £1375\nhttps://www.fly4free.com/flight-deals/europe/business-class-london-bangkok/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "lon-bkk",
+          "bkk-lon"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-22T14:08:05+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: HIGH SEASON ☀️ Cheap full-service flights from Amsterdam to Malaysia & Thailand from €515\nhttps://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "ams-kul"
+        ]
+      }
     }
   ]
 }
