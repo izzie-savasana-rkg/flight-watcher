@@ -2,13 +2,12 @@
   "sent": {
     "b9e61a0c3a8e4ae925e2": "2026-11-25T21:38:13+00:00",
     "f798543441210b2bf688": "2026-11-29T20:27:21+00:00",
-    "bf1de5a29d55bf6ff774": "2026-11-22T19:32:09+00:00",
     "8027f82eb79c93969493": "2026-11-23T23:51:53+00:00",
     "9f6296dee5d7cded2ebe": "2026-11-23T23:51:54+00:00",
     "072c0e68c6fd894d84fd": "2026-11-24T22:24:23+00:00",
     "3e562417134580af0d22": "2026-11-25T21:40:36+00:00",
     "957c57ee4bf72ad4ca7e": "2026-11-26T08:11:51+00:00",
-    "be103c03f45075bc54b4": "2026-12-21T15:15:19+00:00",
+    "be103c03f45075bc54b4": "2026-12-22T23:14:14+00:00",
     "e5b1e9e430c5d879097f": "2026-11-26T21:29:26+00:00",
     "d26097d4017d29857889": "2026-11-27T08:22:45+00:00",
     "da9579c86102f8eb5f45": "2026-11-28T19:59:59+00:00",
@@ -34,64 +33,13 @@
     "a3ece19a7bd27cb44833": "2026-12-16T17:20:18+00:00",
     "345aef682b76a2fb5859": "2026-12-21T15:15:18+00:00",
     "66cfa510f295dee093e3": "2026-12-22T14:08:04+00:00",
-    "d09dac8e0416946b8777": "2026-12-22T14:08:05+00:00"
+    "d09dac8e0416946b8777": "2026-12-22T14:08:05+00:00",
+    "633e80cc37b94a34037c": "2026-12-22T23:14:06+00:00",
+    "7f6b283dbfd0716798ca": "2026-12-22T23:14:08+00:00",
+    "89a3c9710830eb30d970": "2026-12-22T23:14:10+00:00",
+    "20d52ad0406046b14644": "2026-12-22T23:14:13+00:00"
   },
   "log": [
-    {
-      "at": "2026-07-30T21:54:14+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £2080 — 30.0% below normal (median £2972)\nDates: 2026-11-08 → 2026-11-22\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMDhqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTExLTIyagUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 2080.0
-      }
-    },
-    {
-      "at": "2026-07-31T17:16:29+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: PRICE DROP 💥 Cheap full-service flights from Amsterdam to Malaysia for €499\nhttps://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e499/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "ams-kul"
-        ]
-      }
-    },
-    {
-      "at": "2026-08-01T15:46:16+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: Cheap direct flights from London to Phuket or Bangkok, Thailand 🇹🇭 from £398\nhttps://www.fly4free.com/flight-deals/europe/cheap-flights-to-bangkok/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-bkk",
-          "bkk-lon"
-        ]
-      }
-    },
-    {
-      "at": "2026-08-01T21:20:13+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: Cheap full-service flights from London to exotic Malaysian Borneo 🦧 for £473\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysian-borneo-p473/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-kul",
-          "kul-lon"
-        ]
-      }
-    },
-    {
-      "at": "2026-08-03T12:43:14+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £1739 — 41.1% below normal (median £2951)\nDates: 2026-11-11 → 2026-11-25\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMTFqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTExLTI1agUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 1739.0
-      }
-    },
     {
       "at": "2026-08-07T01:54:31+00:00",
       "kind": "anomaly",
@@ -2146,6 +2094,52 @@
           "ams-kul"
         ]
       }
+    },
+    {
+      "at": "2026-12-22T23:14:06+00:00",
+      "kind": "flyertalk",
+      "text": "⭐ <b>FlyerTalk · sale</b> · LGW-BKK\nBusiness class round-trip fares from London Gatwick to Bangkok via Bahrain on Gulf Air with Apex suites, priced £1,379–£1,606 through OTAs, available January–May 2027.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2228043-gf-j-lgwobkk-via-bah-1-379-rt-janomay-2027-a.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2228043-gf-j-lgwobkk-via-bah-1-379-rt-janomay-2027-a.html",
+        "starred": true,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-22T23:14:08+00:00",
+      "kind": "flyertalk",
+      "text": "⭐ <b>FlyerTalk · sale</b> · LCY-DUB, DUB-JFK\nOneworld round-trip fare from London City to Dublin to New York and back for £1,029 return via OTA.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2228030-oneworld-lcy-dub-jfk-1029rtn.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2228030-oneworld-lcy-dub-jfk-1029rtn.html",
+        "starred": true,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-22T23:14:10+00:00",
+      "kind": "flyertalk",
+      "text": "⭐ <b>FlyerTalk · sale</b> · JNB-LHR, LHR-JFK, JNB-FCO\nBusiness class fares from Johannesburg to New York via London and return to Rome in the $1800s, available on Oneworld carriers, allowing travelers to combine South African and European trips.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227988-jnb-nyc-nyc-europe-1844-biz.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227988-jnb-nyc-nyc-europe-1844-biz.html",
+        "starred": true,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-22T23:14:13+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · SEA-MOW, SEA-DOH-MOW\nQatar Airways business class round-trip from Seattle to Moscow priced at $2,754, with optional extension via Doha stopover, significantly below typical $4,000+ fares.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2227913-qr-business-class-o-seattle-moscow-2-754-rt-optional-extended-doha-sto.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2227913-qr-business-class-o-seattle-moscow-2-754-rt-optional-extended-doha-sto.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-22T23:14:14+00:00",
+      "kind": "health",
+      "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
+      "meta": {}
     }
   ]
 }

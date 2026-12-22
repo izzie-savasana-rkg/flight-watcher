@@ -1107,6 +1107,104 @@
         "decoder": "claude"
       },
       "starred": true
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2228043-gf-j-lgwobkk-via-bah-1-379-rt-janomay-2027-a.html": {
+      "forum": "Premium Fare Deals",
+      "title": "GF J: LGW–BKK via BAH from £1,379 RT | Jan–May 2027",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2228043-gf-j-lgwobkk-via-bah-1-379-rt-janomay-2027-a.html",
+      "posted_at": "2026-12-22T08:35:30+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "LGW-BKK"
+        ],
+        "regions": [
+          "Europe",
+          "SEA"
+        ],
+        "cabin": "J",
+        "approx_price": "£1,379–£1,606",
+        "urgency": "days",
+        "summary": "Business class round-trip fares from London Gatwick to Bangkok via Bahrain on Gulf Air with Apex suites, priced £1,379–£1,606 through OTAs, available January–May 2027.",
+        "decoder": "claude"
+      },
+      "starred": true
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2228030-oneworld-lcy-dub-jfk-1029rtn.html": {
+      "forum": "Premium Fare Deals",
+      "title": "Oneworld: LCY-DUB-JFK £1029rtn",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2228030-oneworld-lcy-dub-jfk-1029rtn.html",
+      "posted_at": "2026-12-21T23:43:59+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "LCY-DUB",
+          "DUB-JFK"
+        ],
+        "regions": [
+          "Europe",
+          "North America"
+        ],
+        "cabin": null,
+        "approx_price": "£1029",
+        "urgency": "unknown",
+        "summary": "Oneworld round-trip fare from London City to Dublin to New York and back for £1,029 return via OTA.",
+        "decoder": "claude"
+      },
+      "starred": true
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227988-jnb-nyc-nyc-europe-1844-biz.html": {
+      "forum": "Premium Fare Deals",
+      "title": "JNB-NYC / NYC-Europe $1844 Biz",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227988-jnb-nyc-nyc-europe-1844-biz.html",
+      "posted_at": "2026-12-21T05:02:31+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "JNB-LHR",
+          "LHR-JFK",
+          "JNB-FCO"
+        ],
+        "regions": [
+          "Africa",
+          "Europe",
+          "North America"
+        ],
+        "cabin": "J",
+        "approx_price": "$1800-$1844",
+        "urgency": "unknown",
+        "summary": "Business class fares from Johannesburg to New York via London and return to Rome in the $1800s, available on Oneworld carriers, allowing travelers to combine South African and European trips.",
+        "decoder": "claude"
+      },
+      "starred": true
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2227913-qr-business-class-o-seattle-moscow-2-754-rt-optional-extended-doha-sto.html": {
+      "forum": "Premium Fare Deals",
+      "title": "QR Business Class – Seattle to Moscow from $2,754 RT, with optional extended Doha sto",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2227913-qr-business-class-o-seattle-moscow-2-754-rt-optional-extended-doha-sto.html",
+      "posted_at": "2026-12-19T08:14:01+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "SEA-MOW",
+          "SEA-DOH-MOW"
+        ],
+        "regions": [
+          "North America",
+          "Middle East",
+          "Europe"
+        ],
+        "cabin": "business",
+        "approx_price": "$2,754 USD",
+        "urgency": "unknown",
+        "summary": "Qatar Airways business class round-trip from Seattle to Moscow priced at $2,754, with optional extension via Doha stopover, significantly below typical $4,000+ fares.",
+        "decoder": "claude"
+      },
+      "starred": false
     }
   }
 }
