@@ -37,29 +37,11 @@
     "633e80cc37b94a34037c": "2026-12-22T23:14:06+00:00",
     "7f6b283dbfd0716798ca": "2026-12-22T23:14:08+00:00",
     "89a3c9710830eb30d970": "2026-12-22T23:14:10+00:00",
-    "20d52ad0406046b14644": "2026-12-22T23:14:13+00:00"
+    "20d52ad0406046b14644": "2026-12-22T23:14:13+00:00",
+    "d9e3a0614123b074dbf9": "2026-12-23T13:53:45+00:00",
+    "fd7e122487edf3446f48": "2026-12-23T13:53:45+00:00"
   },
   "log": [
-    {
-      "at": "2026-08-07T01:54:31+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £1739 — 40.6% below normal (median £2927)\nDates: 2026-11-18 → 2026-12-02\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMThqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTEyLTAyagUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 1739.0
-      }
-    },
-    {
-      "at": "2026-08-07T09:42:22+00:00",
-      "kind": "anomaly",
-      "text": "<b>AMS→KUL</b> return £1815 — 30.0% below normal (median £2594)\nDates: 2026-11-17 → 2026-11-24\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMTdqBRIDQU1TcgUSA0tVTBoaEgoyMDI2LTExLTI0agUSA0tVTHIFEgNBTVNCAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "ams-kul",
-        "trip": "return",
-        "price": 1815.0
-      }
-    },
     {
       "at": "2026-08-07T20:12:58+00:00",
       "kind": "feed",
@@ -2140,6 +2122,31 @@
       "kind": "health",
       "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
       "meta": {}
+    },
+    {
+      "at": "2026-12-23T13:53:45+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: PEAK SEASON 🌴 Turkish Airlines flights from Germany & Austria to South East Asia from €556\nhttps://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "fra-kul",
+          "fra-sin"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-23T13:53:45+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: Cheap full-service flights from London & Amsterdam to Bali, Indonesia 🌸 from £463\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-amsterdam-to-bali-e583/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "lon-cgk",
+          "cgk-lon",
+          "lon-dps"
+        ]
+      }
     }
   ]
 }
