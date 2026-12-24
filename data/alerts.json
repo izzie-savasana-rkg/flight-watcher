@@ -37,19 +37,10 @@
     "89a3c9710830eb30d970": "2026-12-22T23:14:10+00:00",
     "20d52ad0406046b14644": "2026-12-22T23:14:13+00:00",
     "d9e3a0614123b074dbf9": "2026-12-23T13:53:45+00:00",
-    "fd7e122487edf3446f48": "2026-12-23T13:53:45+00:00"
+    "fd7e122487edf3446f48": "2026-12-23T13:53:45+00:00",
+    "07f1224374c9de7ea905": "2026-12-24T13:59:27+00:00"
   },
   "log": [
-    {
-      "at": "2026-08-08T08:09:26+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £1738 — 40.6% below normal (median £2927)\nDates: 2026-11-18 → 2026-11-25\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMThqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTExLTI1agUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 1738.0
-      }
-    },
     {
       "at": "2026-08-08T08:11:56+00:00",
       "kind": "feed",
@@ -2138,6 +2129,17 @@
       "kind": "health",
       "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
       "meta": {}
+    },
+    {
+      "at": "2026-12-24T13:59:27+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: Full-service Vietnam Airlines direct flights from London to Hanoi or Ho Chi Minh from £574\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "lon-sgn"
+        ]
+      }
     }
   ]
 }
