@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-25T13:37:14+00:00",
+  "started_at": "2026-12-25T22:48:00+00:00",
   "modules": {
     "prices": {
-      "observations": 0,
+      "observations": 2,
       "alerts": 0,
-      "errors": 42
+      "errors": 37
     },
     "flyertalk": {
       "new_threads": 0,
@@ -13,12 +13,12 @@
       "feed_errors": 2
     },
     "feeds": {
-      "new_items": 6,
+      "new_items": 7,
       "alerts": 0,
       "feed_errors": 0
     }
   },
-  "finished_at": "2026-12-25T13:52:08+00:00",
+  "finished_at": "2026-12-25T23:01:46+00:00",
   "google_queries_used": 42,
-  "run_count": 500
+  "run_count": 501
 }
