@@ -1,11 +1,7 @@
 {
   "sent": {
-    "b9e61a0c3a8e4ae925e2": "2026-11-25T21:38:13+00:00",
     "f798543441210b2bf688": "2026-11-29T20:27:21+00:00",
-    "3e562417134580af0d22": "2026-11-25T21:40:36+00:00",
-    "957c57ee4bf72ad4ca7e": "2026-11-26T08:11:51+00:00",
-    "be103c03f45075bc54b4": "2026-12-25T13:52:08+00:00",
-    "e5b1e9e430c5d879097f": "2026-11-26T21:29:26+00:00",
+    "be103c03f45075bc54b4": "2026-12-26T21:58:01+00:00",
     "d26097d4017d29857889": "2026-11-27T08:22:45+00:00",
     "da9579c86102f8eb5f45": "2026-11-28T19:59:59+00:00",
     "34019d672bbf1cbf9b37": "2026-11-28T20:00:02+00:00",
@@ -37,29 +33,10 @@
     "20d52ad0406046b14644": "2026-12-22T23:14:13+00:00",
     "d9e3a0614123b074dbf9": "2026-12-23T13:53:45+00:00",
     "fd7e122487edf3446f48": "2026-12-23T13:53:45+00:00",
-    "07f1224374c9de7ea905": "2026-12-24T13:59:27+00:00"
+    "07f1224374c9de7ea905": "2026-12-24T13:59:27+00:00",
+    "4a940dc6377b71f2cbf3": "2026-12-26T21:58:01+00:00"
   },
   "log": [
-    {
-      "at": "2026-08-09T14:20:14+00:00",
-      "kind": "anomaly",
-      "text": "<b>AMS→KUL</b> return £1723 — 33.2% below normal (median £2581)\nDates: 2026-08-26 → 2026-09-09\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMjZqBRIDQU1TcgUSA0tVTBoaEgoyMDI2LTA5LTA5agUSA0tVTHIFEgNBTVNCAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "ams-kul",
-        "trip": "return",
-        "price": 1723.0
-      }
-    },
-    {
-      "at": "2026-08-09T19:52:43+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £1738 — 36.8% below normal (median £2749)\nDates: 2026-11-18 → 2026-11-25\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMThqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTExLTI1agUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 1738.0
-      }
-    },
     {
       "at": "2026-08-09T19:55:05+00:00",
       "kind": "feed",
@@ -2131,6 +2108,24 @@
     },
     {
       "at": "2026-12-25T13:52:08+00:00",
+      "kind": "health",
+      "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
+      "meta": {}
+    },
+    {
+      "at": "2026-12-26T21:58:01+00:00",
+      "kind": "feed",
+      "text": "[public] <b>Fly4Free</b>: High Season Sale to South East Asia 😎 🌴 Cheap full-service flights from Amsterdam to many destinations from €496\nhttps://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-south-east-asia-e496/",
+      "meta": {
+        "feed": "Fly4Free",
+        "watches": [
+          "ams-kul",
+          "ams-sin"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-26T21:58:01+00:00",
       "kind": "health",
       "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
       "meta": {}
