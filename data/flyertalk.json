@@ -1205,6 +1205,29 @@
         "decoder": "claude"
       },
       "starred": false
+    },
+    "https://www.flyertalk.com/forum/premium-fare-deals/2228105-dub-las-dub-860-ba-biz-rtn.html": {
+      "forum": "Premium Fare Deals",
+      "title": "Dub-Las-Dub- £860 BA BIZ RTN",
+      "link": "https://www.flyertalk.com/forum/premium-fare-deals/2228105-dub-las-dub-860-ba-biz-rtn.html",
+      "posted_at": "2026-12-23T19:29:06+00:00",
+      "decoded": {
+        "is_deal": true,
+        "deal_type": "sale",
+        "routes": [
+          "DUB-LAS"
+        ],
+        "regions": [
+          "Europe",
+          "US"
+        ],
+        "cabin": "J",
+        "approx_price": "£860",
+        "urgency": "ongoing",
+        "summary": "British Airways business class return flights from Dublin to Las Vegas in July available for £860 per person via Google Flights OTA.",
+        "decoder": "claude"
+      },
+      "starred": false
     }
   }
 }

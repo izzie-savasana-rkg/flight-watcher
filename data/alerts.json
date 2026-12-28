@@ -1,7 +1,7 @@
 {
   "sent": {
     "f798543441210b2bf688": "2026-11-29T20:27:21+00:00",
-    "be103c03f45075bc54b4": "2026-12-26T21:58:01+00:00",
+    "be103c03f45075bc54b4": "2026-12-28T16:44:47+00:00",
     "da9579c86102f8eb5f45": "2026-11-28T19:59:59+00:00",
     "34019d672bbf1cbf9b37": "2026-11-28T20:00:02+00:00",
     "e983bc73e38ab2968de3": "2026-11-28T20:00:04+00:00",
@@ -34,30 +34,10 @@
     "fd7e122487edf3446f48": "2026-12-23T13:53:45+00:00",
     "07f1224374c9de7ea905": "2026-12-24T13:59:27+00:00",
     "4a940dc6377b71f2cbf3": "2026-12-26T21:58:01+00:00",
-    "5ea84cb1de5f0c7bcd2c": "2026-12-27T13:19:36+00:00"
+    "5ea84cb1de5f0c7bcd2c": "2026-12-27T13:19:36+00:00",
+    "ed1175e6e01f11f08ac5": "2026-12-28T16:44:46+00:00"
   },
   "log": [
-    {
-      "at": "2026-08-12T09:51:14+00:00",
-      "kind": "feed",
-      "text": "[public] <b>Fly4Free</b>: HIGH SEASON ☀️ 🌴 Cheap full-service flights from London to the Philippines  for £403\nhttps://www.fly4free.com/flight-deals/europe/flights-from-london-to-the-philippines-p403/",
-      "meta": {
-        "feed": "Fly4Free",
-        "watches": [
-          "lon-mnl"
-        ]
-      }
-    },
-    {
-      "at": "2026-08-12T20:25:11+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→BKK</b> return £1332 — 34.7% below normal (median £2041)\nDates: 2026-08-29 → 2026-09-12\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDgtMjlqBRIDTE9OcgUSA0JLSxoaEgoyMDI2LTA5LTEyagUSA0JLS3IFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-bkk",
-        "trip": "return",
-        "price": 1332.0
-      }
-    },
     {
       "at": "2026-08-13T07:51:10+00:00",
       "kind": "anomaly",
@@ -2132,6 +2112,22 @@
           "cgk-lon"
         ]
       }
+    },
+    {
+      "at": "2026-12-28T16:44:46+00:00",
+      "kind": "flyertalk",
+      "text": "<b>FlyerTalk · sale</b> · DUB-LAS\nBritish Airways business class return flights from Dublin to Las Vegas in July available for £860 per person via Google Flights OTA.\nhttps://www.flyertalk.com/forum/premium-fare-deals/2228105-dub-las-dub-860-ba-biz-rtn.html",
+      "meta": {
+        "thread": "https://www.flyertalk.com/forum/premium-fare-deals/2228105-dub-las-dub-860-ba-biz-rtn.html",
+        "starred": false,
+        "deal_type": "sale"
+      }
+    },
+    {
+      "at": "2026-12-28T16:44:47+00:00",
+      "kind": "health",
+      "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
+      "meta": {}
     }
   ]
 }
