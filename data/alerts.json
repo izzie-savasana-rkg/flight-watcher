@@ -1,7 +1,6 @@
 {
   "sent": {
-    "f798543441210b2bf688": "2026-11-29T20:27:21+00:00",
-    "be103c03f45075bc54b4": "2026-12-28T16:44:47+00:00",
+    "be103c03f45075bc54b4": "2026-12-29T23:44:53+00:00",
     "29b0e344d704f1913ef4": "2026-12-04T20:47:32+00:00",
     "5a31aed24e907d523e47": "2026-12-04T20:47:34+00:00",
     "18c6328e7b1e3cb1574a": "2026-12-04T20:47:37+00:00",
@@ -36,16 +35,6 @@
     "a8e8e6474c824febc1c7": "2026-12-29T02:03:17+00:00"
   },
   "log": [
-    {
-      "at": "2026-08-13T13:45:18+00:00",
-      "kind": "anomaly",
-      "text": "<b>AMS→KUL</b> return £1511 — 38.2% below normal (median £2444)\nDates: 2026-11-24 → 2026-12-01\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMjRqBRIDQU1TcgUSA0tVTBoaEgoyMDI2LTEyLTAxagUSA0tVTHIFEgNBTVNCAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "ams-kul",
-        "trip": "return",
-        "price": 1511.0
-      }
-    },
     {
       "at": "2026-08-14T02:44:10+00:00",
       "kind": "anomaly",
@@ -2127,6 +2116,12 @@
           "lon-dps"
         ]
       }
+    },
+    {
+      "at": "2026-12-29T23:44:53+00:00",
+      "kind": "health",
+      "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
+      "meta": {}
     }
   ]
 }
