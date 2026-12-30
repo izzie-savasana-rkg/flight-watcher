@@ -1,6 +1,6 @@
 {
   "sent": {
-    "be103c03f45075bc54b4": "2026-12-29T23:44:53+00:00",
+    "be103c03f45075bc54b4": "2026-12-30T23:48:22+00:00",
     "29b0e344d704f1913ef4": "2026-12-04T20:47:32+00:00",
     "5a31aed24e907d523e47": "2026-12-04T20:47:34+00:00",
     "18c6328e7b1e3cb1574a": "2026-12-04T20:47:37+00:00",
@@ -35,16 +35,6 @@
     "a8e8e6474c824febc1c7": "2026-12-29T02:03:17+00:00"
   },
   "log": [
-    {
-      "at": "2026-08-14T02:44:10+00:00",
-      "kind": "anomaly",
-      "text": "<b>LON→SIN</b> return £1859 — 31.1% below normal (median £2698)\nDates: 2026-09-02 → 2026-09-16\nhttps://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMDktMDJqBRIDTE9OcgUSA1NJThoaEgoyMDI2LTA5LTE2agUSA1NJTnIFEgNMT05CAQFIA5gBAQ==&hl=&curr=GBP",
-      "meta": {
-        "watch": "lon-sin",
-        "trip": "return",
-        "price": 1859.0
-      }
-    },
     {
       "at": "2026-08-14T02:45:37+00:00",
       "kind": "anomaly",
@@ -2119,6 +2109,12 @@
     },
     {
       "at": "2026-12-29T23:44:53+00:00",
+      "kind": "health",
+      "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
+      "meta": {}
+    },
+    {
+      "at": "2026-12-30T23:48:22+00:00",
       "kind": "health",
       "text": "Scanner unhealthy: a full run produced zero successful Google Flights queries. fast-flights may be broken or blocked.",
       "meta": {}
